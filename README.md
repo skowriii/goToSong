@@ -1,20 +1,29 @@
-# Warning
+# goToSong
+goToSong is a Spicetify extension which allows to go to a song in the playlist it's currently playing from.
 
-This project is deprecated and should not be used for bundling spicetify extensions or custom apps. Please use [`esbuild`](https://esbuild.github.io/), [`Bun's bundler`](https://bun.com/docs/bundler), [`Rollup`](https://rollupjs.org/) or [`webpack`](https://webpack.js.org/)/[`rspack`](https://rspack.rs/) with your own config. This project won't be receiving any more updates until further notice.
+<p align="center" width="100%">
+    <video src="https://github.com/user-attachments/assets/5e8ecdc1-004b-4c65-90a5-23ca4af6643f" width="80%" controls></video>
+</p>
 
-# Spicetify Creator
+You can access this option anywhere you can right-click on the currently playing song, if it's from a playlist.
 
-Spicetify Creator is a tool to compile modern Typescript/Javascript code to Spicetify extensions and custom apps.
+# Installation
+Click on the latest release, download `goToSong.js` and follow [Spicetify's guide](https://spicetify.app/docs/customization/extensions) to finish the installation.
 
-## Features
-- Typescript and React syntax
-- Import node packages
-- CSS/SCSS with PostCSS support
-- Extremely fast compile time with esbuild.
-- Plugins
+## NixOS
+The best way is to use [spicetify-nix](https://github.com/Gerg-L/spicetify-nix). Once installed, add this to `enabledExtensions`:
 
-## Docs
-Check out [Spicetify's docs](https://spicetify.app/docs/development/spicetify-creator/the-basics)!
+```nix
+{
+    src = "${pkgs.fetchFromGitHub {
+        owner = "skowriii";
+        repo = "goToSong";
+        tag = "v2026.12.14.1";
+        hash = "sha256-Pg4Mhut62cZlXIE5/yUP5UYCPcQlh32nH9Kqkst1NbA=";
+    }}/dist";
+    name = "goToSong.js";
+}
+```
 
 ## Made with Spicetify Creator
 - https://github.com/spicetify/spicetify-creator
