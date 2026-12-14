@@ -1,0 +1,16 @@
+[
+	{
+		"name": "goToSong",
+		"description": "Spicetify extension to go to a song in the playlist it's currently playing from",
+		"preview": "assets/showcase.png",
+		"main": "dist/goToSong.js",
+		"readme": "README.md",
+		"authors": [
+			{
+				"name": "skowriii",
+				"url": "https://github.com/skowriii"
+			}
+		],
+		"tags": ["playlists"]
+	}
+]
