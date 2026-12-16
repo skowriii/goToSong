@@ -18,8 +18,8 @@ The best way is to use [spicetify-nix](https://github.com/Gerg-L/spicetify-nix).
     src = "${pkgs.fetchFromGitHub {
         owner = "skowriii";
         repo = "goToSong";
-        tag = "v2026.12.14.1";
-        hash = "sha256-Pg4Mhut62cZlXIE5/yUP5UYCPcQlh32nH9Kqkst1NbA=";
+        tag = "v2026.12.16.1";
+        hash = "sha256-NpJpFUzWHveupNOjMZT0NTq8rcN3e30GZhdZVXa/MaE=";
     }}/dist";
     name = "goToSong.js";
 }
