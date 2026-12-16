@@ -64,7 +64,7 @@ async function handleClick(
 	playlistView?.scrollTo({ top: (playlistY || 0) + ((trackHeight || 0) * trackNumber), behavior: "instant" });;
 }
 
-export default async function main() {
+async function main() {
 	while (!Spicetify.URI || !Spicetify.Player || !Spicetify.Platform || !Spicetify.ContextMenu) {
 		await new Promise(resolve => setTimeout(resolve, 1000));
 	}
@@ -83,3 +83,5 @@ export default async function main() {
 	item.register();
 	extensionWindow.goToSongContextMenuItem = item;
 }
+
+void main()
