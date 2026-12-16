@@ -65,7 +65,11 @@ async function handleClick(
 }
 
 async function main() {
-	while (!Spicetify.URI || !Spicetify.Player || !Spicetify.Platform || !Spicetify.ContextMenu) {
+	while (!Spicetify.URI
+			|| !Spicetify.Player
+			|| !Spicetify.Platform
+			|| !Spicetify.ContextMenu
+			|| !Spicetify.Locale) {
 		await new Promise(resolve => setTimeout(resolve, 1000));
 	}
 
@@ -73,19 +77,14 @@ async function main() {
 	const translations: Record<string, string> = {
 		en: "Go to song in playlist",
 		pl: "Przejdź do piosenki w playliście"
-	const extensionWindow = window as Window & {
-		goToSongContextMenuItem?: Spicetify.ContextMenu.Item;
 	};
-	const item = new Spicetify.ContextMenu.Item(
+
+	new Spicetify.ContextMenu.Item(
 		translations[language] ?? translations.en,
 		handleClick,
 		itemIsTrackPlayingFromPlaylist,
 		"goToAlbum"
-	);
-
-	extensionWindow.goToSongContextMenuItem?.deregister();
-	item.register();
-	extensionWindow.goToSongContextMenuItem = item;
+	).register();
 }
 
 void main()
