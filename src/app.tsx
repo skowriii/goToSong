@@ -36,7 +36,7 @@ async function handleClick(
 	if (currentPage.pathname !== playlistUrl) {
 		Platform.History.push(`${playlistUrl}?highlight=${encodeURIComponent(uris[0])}`);
 
-		await new Promise(resolve => requestAnimationFrame(resolve));
+		await new Promise(resolve => setTimeout(resolve, 100));
 	} else {
 		Platform.History.replace(`${playlistUrl}?highlight=${encodeURIComponent(uris[0])}`);
 	}
@@ -58,7 +58,7 @@ async function handleClick(
 	}
 
 	if (!playlistY && !trackHeight) {
-		await new Promise(resolve => requestAnimationFrame(resolve));
+		await new Promise(resolve => setTimeout(resolve, 100));
 	}
 
 	playlistView?.scrollTo({ top: (playlistY || 0) + ((trackHeight || 0) * trackNumber), behavior: "instant" });;
