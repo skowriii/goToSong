@@ -1,9 +1,7 @@
 # goToSong
 goToSong is a Spicetify extension which allows to go to a song in the playlist it's currently playing from.
 
-<p align="center" width="100%">
-    <video src="https://github.com/user-attachments/assets/5e8ecdc1-004b-4c65-90a5-23ca4af6643f" width="80%" controls></video>
-</p>
+https://github.com/user-attachments/assets/32df78ff-3960-401f-9b8a-f2ae80a5f331
 
 You can access this option anywhere you can right-click on the currently playing song, if it's from a playlist.
 
