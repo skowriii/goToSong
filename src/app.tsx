@@ -69,11 +69,15 @@ async function main() {
 		await new Promise(resolve => setTimeout(resolve, 1000));
 	}
 
+	const language = Spicetify.Locale.getLocale();
+	const translations: Record<string, string> = {
+		en: "Go to song in playlist",
+		pl: "Przejdź do piosenki w playliście"
 	const extensionWindow = window as Window & {
 		goToSongContextMenuItem?: Spicetify.ContextMenu.Item;
 	};
 	const item = new Spicetify.ContextMenu.Item(
-		"Go to song in playlist",
+		translations[language] ?? translations.en,
 		handleClick,
 		itemIsTrackPlayingFromPlaylist,
 		"goToAlbum"
