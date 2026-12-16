@@ -17,7 +17,7 @@ The best way is to use [spicetify-nix](https://github.com/Gerg-L/spicetify-nix).
         owner = "skowriii";
         repo = "goToSong";
         tag = "v2026.12.16.2";
-        hash = "sha256-xkWp6jJAHEWXV+eWtiMN82Hm0moOBGEx9ZFsdBVWa/Q=";
+        hash = "sha256-2diEM8fwmWlHIwBxLjJ+iTBAClRplaivadkYI3V6UFA=";
     }}/dist";
     name = "goToSong.js";
 }
