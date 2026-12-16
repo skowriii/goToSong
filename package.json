@@ -1,6 +1,6 @@
 {
   "name": "goToSong",
-  "version": "v2026.12.16.1",
+  "version": "v2026.12.16.2",
   "private": true,
   "scripts": {
     "build": "esbuild src/app.tsx --bundle --minify --outfile=dist/goToSong.js",

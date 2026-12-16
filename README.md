@@ -16,7 +16,7 @@ The best way is to use [spicetify-nix](https://github.com/Gerg-L/spicetify-nix).
     src = "${pkgs.fetchFromGitHub {
         owner = "skowriii";
         repo = "goToSong";
-        tag = "v2026.12.16.1";
+        tag = "v2026.12.16.2";
         hash = "sha256-xkWp6jJAHEWXV+eWtiMN82Hm0moOBGEx9ZFsdBVWa/Q=";
     }}/dist";
     name = "goToSong.js";
